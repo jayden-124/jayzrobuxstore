@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jayz Robux Store</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#0f172a;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    margin:0;
+}
+
+.card{
+    background:#1e293b;
+    padding:25px;
+    border-radius:15px;
+    width:350px;
+}
+
+h1{
+    text-align:center;
+    color:#00ff88;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    margin-bottom:15px;
+    border:none;
+    border-radius:8px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#00ff88;
+    font-weight:bold;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Jayz Robux Store</h1>
+
+<label>Username Roblox</label>
+<input type="text" id="user">
+
+<label>Jumlah RBX</label>
+<input type="number" id="rbx">
+
+<label>Harga (Rp)</label>
+<input type="number" id="harga">
+
+<button onclick="pesan()">Pesan Sekarang</button>
+
+</div>
+
+<script>
+
+function pesan(){
+
+const user = document.getElementById("user").value;
+const rbx = document.getElementById("rbx").value;
+const harga = document.getElementById("harga").value;
+
+const orderID =
+"JRS-" +
+Date.now();
+
+const pesan =
+`Halo admin, saya ingin membeli Robux.
+
+ID Pesanan: ${orderID}
+
+Username Roblox: ${user}
+Jumlah RBX: ${rbx}
+Harga: Rp${harga}`;
+
+window.open(
+`https://wa.me/6282156486417?text=${encodeURIComponent(pesan)}`
+);
+
+}
+
+</script>
+
+</body>
+</html>
